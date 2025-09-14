@@ -1,0 +1,324 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html, body{
+    font-family: "Rubik", sans-serif;
+    font-style: normal;
+    min-width: 375px;
+}
+.container{
+    height: 100%;
+    width: 100%;
+    max-width: 1170px;
+    padding: 0 15px;
+    margin-left: auto;
+    margin-right: auto;
+    border: 1px solid red;
+}
+.header-wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+ul{
+    list-style: none;
+}
+.menu {
+    display: flex;
+    gap: 24px;
+}
+.main-wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 800px;
+}
+.main-img {
+    align-self: flex-end;
+    max-width: 656px;
+    width: 100%;
+}
+a {
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+button{
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+    transition: .2s;
+}
+button:hover{
+    transform: translateY(-5px) ;
+}
+.header{
+    padding: 14px 0;
+    background: #0a61f7;
+}
+.menu {
+    display: flex;
+    gap: 24px;
+}
+.menu-icon {
+    display: none;
+}
+.menu-link {
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 20px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #fff;
+}
+.main-title{
+    font-weight: 500;
+    font-size: 58px;
+    line-height: 68px;
+    color: #363940;
+    margin-bottom: 30px;
+}
+.main.text {
+    margin-bottom: 40px;
+    max-width: 380px;
+}
+.text  {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 22px;
+    color: #95a1bb;
+}
+.btn {
+    border-radius: 4px;
+    width: 152px;
+    height: 51px;
+    background: #0a61f7;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 1.4;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #fff;
+}
+.rates-section {
+    padding: 100px 0;
+    background: #f9fafc;
+}
+.rates-section .title {
+    margin-bottom: 20px;
+}
+.rates-section .text {
+    margin-bottom: 40px;
+    text-align: center;
+}
+.rates-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.title{
+    font-weight: 500;
+    font-size: 32px;
+    line-height: 43px;
+    color: #363940;
+}
+.table  {
+    border-collapse: collapse;
+}
+th,td {
+    border: 1px solid #95a1bb;
+    width: 240px;
+    padding: 15px 0;
+    text-align: center;
+}
+.table-subtitle.gray {
+    color: #95a1bb;
+}
+.table-title {
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 1.22222;
+    color: #363940;
+}
+.table-subtitle {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 1.57143;
+    color: #363940;
+    text-align: left;
+    padding-left: 20px;
+}
+.table-footer td {
+    padding: 30px 0;
+}
+.table-link {
+    color: #0a61f7;
+}
+.table-btn {
+    border: 1px solid #0a61f7;
+    border-radius: 4px;
+    width: 140px;
+    height: 36px;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 1.63333;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #0a61f7;
+    padding: 8px 0;
+}
+.table-btn.active {
+    background-color: #0a61f7;
+    color: #fff;
+}
+.create-account-section {
+    padding: 100px 0;
+}
+.create-account-section .title {
+    margin-bottom: 50px;
+}
+.create-account-section .text {
+    margin-bottom: 40px;
+    max-width: 500px;
+}
+.account-wrapper {
+    display: flex;
+    justify-content: space-between;
+}
+.list-item {
+    list-style-image: url("./assets/image/Check.svg") ;
+    margin-left: 30px;
+    margin-bottom: 15px;
+    color: #363940;
+}
+form {
+    width: 100%;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.fields-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+input, select, textarea, fieldset {
+    border: 1px solid #95a1bb;
+    border-radius: 4px;
+    padding: 14px 15px;
+}
+input, select, textarea, fieldset, label, legend, input::placeholder, select::placeholder, textarea::placeholder {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.4;
+    color: #95a1bb;
+    font-family: inherit;
+}
+input [type="text"] {
+    width: 100%;
+}
+input[type="email"], input[type="password"], input[type="date"], select{
+    width: 230px;
+    height: 50px;
+    flex-grow: 1;
+}
+input[type="radio"], input[type="checkbox"], input[type="date"], select {
+    cursor: pointer;
+}
+.stack fieldset {
+    display: flex;
+    column-gap: 30px;
+}
+fieldset {
+    width: 100%;
+    padding: 30px 15px;
+}
+textarea {
+    width: 100%;
+    min-height: 80px;
+    resize: none;
+}
+form .btn {
+    width: 100%;
+}
+select {
+    background: url("./assets/image/Arrow-down.svg") no-repeat right 15px top 50%;
+    appearance: none;
+}
+input [type="date"]::-webkit-calendar-picker-indicator {
+    background: url("./assets/image/Calendar.svg") no-repeat;
+}
+.footer {
+    padding: 20px 0;
+    background: #0a61f7;
+    text-align: center;
+}
+.span{
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 1.57143;
+    color: #fff;
+}
+/*Tablet*/
+@media screen and (max-width: 1400px) {
+    .main-wrapper {
+        flex-direction: column;
+        min-height: auto;
+    }
+    .main-info {
+        align-self: flex-start;
+        margin: 100px 0 80px;
+    }
+    .main-img {
+        align-self: center;
+    }
+    .table {
+        width: 940px;
+    }
+    .table-wrapper {
+        overflow-x: auto;
+        width: 100%;
+        max-width: 940px;
+    }
+    .account-wrapper {
+        flex-direction: column;
+        gap: 70px;
+    }
+    .create-account-section .text {
+        max-width: unset;
+    }
+    form {
+        align-self: center;
+    }
+}
+
+/*Mobile*/
+@media screen and (max-width: 576px) {
+    .menu {
+        display: none;
+    }
+    .menu-icon {
+        display: block;
+    }
+    .main-info {
+        margin: 60px 0;
+    }
+    .main-title {
+        font-size: 52px;
+        line-height: 1.15385;
+    }
+    .account-wrapper {
+        gap: 60px;
+    }
+    label {
+        white-space: nowrap;
+    }
+    fieldset {
+        flex-wrap: wrap;
+        row-gap: 20px;
+    }
+}
